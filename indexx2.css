@@ -1,0 +1,198 @@
+ @import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Averia+Libre&family=Bebas+Neue&family=Berkshire+Swash&family=Comfortaa:wght@700&family=Concert+One&family=Fredoka+One&family=Mochiy+Pop+One&family=Patrick+Hand&family=Permanent+Marker&family=Righteous&family=Roboto:wght@500&family=Rubik+Moonrocks&family=Secular+One&display=swap');
+
+ * {
+     font-family: 'Patrick Hand', 'Roboto';
+ }
+
+ @media only screen and (max-width:952px) {
+     * {
+         margin: 0;
+         padding: 0;
+     }
+
+     div.nvdiv {
+         justify-content: center;
+         align-items: center;
+     }
+
+     body {
+         overflow-x: hidden;
+     }
+
+     .rock {
+         position: absolute;
+         display: block;
+         height: 3.5em;
+         top: 3vh;
+         float: right;
+         right: 5%;
+         z-index: 9999;
+     }
+
+     .rock img.rock {
+         position: absolute;
+     }
+
+     .rock[name="rock3"] {
+
+         display: none;
+     }
+
+     div.topnav {
+         position: fixed;
+         top: 0;
+         height: 100vh;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         flex-direction: column;
+         background-color: blue;
+         width: 100vw;
+         background-color: rgb(1, 12, 41);
+         font-size: large;
+         transform: translateX(100%);
+         transition: all 0.3s ease-in-out;
+         z-index: 9999;
+         overflow-y: scroll;
+     }
+
+     .active .topnav {
+         transform: translateX(0);
+         pointer-events: auto;
+
+     }
+
+     .active div.rock img.rock[name="rock1"] {
+         display: none;
+     }
+
+     .active div.rock img.rock[name="rock3"] {
+         display: block;
+     }
+
+     a.nvcont {
+         margin-top: 30px;
+
+     }
+
+     a.nvcont:hover {
+         color: aqua;
+     }
+
+
+     .vh {
+         height: 80vh;
+         z-index: -100;
+         position: absolute;
+         left: 0;
+         width: 100vw;
+         bottom: 0;
+         right: 0;
+         top: 20vh;
+     }
+
+     .AK-img {
+         border: none;
+         animation: none;
+         border-radius: 0;
+         opacity: 0.4;
+         position: fixed;
+         box-shadow: -0.43px -0px 10px white;
+     }
+
+     .Biocont {
+         box-shadow: inset 20px 20px 100px rgb(7 22 82), inset -100px -20px 200px rgb(169 5 5);
+
+         justify-content: center;
+
+     }
+
+     .Bio {
+         border: none;
+         box-shadow: -10px -10px 10px rgb(1, 9, 32), 10px 10px 10px rgb(1, 9, 32);
+         margin-top: 20px;
+     }
+
+     div.bioanime {
+         box-shadow: inset 20px 20px 100px rgb(3, 13, 44), inset -100px -20px 200px rgb(114, 0, 245);
+         display: flex;
+         align-items: center;
+
+     }
+
+
+
+
+     div.SGs7c {
+         position: absolute;
+         top: 25vh;
+
+     }
+
+     .SGul li::after {
+         background-color: rgb(5, 31, 111);
+         /* background-color: rgb(253, 0, 82); */
+         /* background-color: red; */
+     }
+
+
+     .introop {
+         height: 60vh;
+         margin: 0px 20px 200px 20px;
+         width: auto;
+         border: none;
+         display: flex;
+         justify-content: space-around;
+         align-items: center;
+         padding: 0px;
+     }
+
+     .AKname {
+         font-size: 150%;
+     }
+
+
+
+     .AKsyntax {
+         margin-top: 10vh;
+     }
+
+     div.topnav {
+         font-size: 1em;
+     }
+
+     .int1 {
+
+         height: 50vh;
+
+     }
+
+
+
+
+
+
+
+
+
+
+ }
+
+ /* ------------------------------------------------------ */
+ @media screen and (max-height:450px) {
+     div.topnav {
+         display: flex;
+         flex-direction: row;
+         justify-content: space-evenly;
+         height: 100%;
+         overflow-y: hidden;
+         justify-content: flex-start;
+     }
+
+     a.nvcont {
+         display: block;
+         margin: 3em;
+         width: auto;
+
+     }
+ }

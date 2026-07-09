@@ -1,0 +1,488 @@
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Roboto:wght@500&family=Secular+One&display=swap');
+/* font-family: 'Mochiy Pop One', sans-serif; */
+/* font-family: 'Rubik Moonrocks', cursive; */
+/* font-family: 'Averia Libre', cursive; */
+/* font-family: 'Permanent Marker', cursive; */
+
+@media only screen and (min-width:952px) {
+    .topnav a {
+        min-width: 80px;
+        padding: 30px;
+
+    }
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.rock {
+    display: none;
+}
+
+body {
+    background-color: rgb(1, 12, 41);
+    overflow-x: hidden;
+    padding-bottom: 3%;
+}
+
+.introop {
+    display: flex;
+    height: auto;
+    width: 100vw;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 10vh;
+
+}
+
+.AK-img {
+    /* border-radius: 50px; */
+    border: 5px solid greenyellow;
+    animation: AKimgAnimate 5s ease-out infinite;
+    opacity: 0.4;
+    transition: all 1s ease-in-out;
+}
+
+.vh {
+    /* height: 330px; */
+
+    width: 70%;
+    position: absolute;
+    z-index: -555;
+    top: 30%;
+    /* bottom: 30%; */
+    left: 0%;
+}
+
+@keyframes AKimgAnimate {
+    10% {
+        border: 5px solid greenyellow;
+        transform: translate(100%);
+    }
+
+    20% {
+        border: 5px solid rgb(220, 255, 47);
+        transform: translate(0%);
+    }
+
+    30% {
+        border: 5px solid rgb(47, 175, 255);
+        transform: rotate(180deg);
+    }
+
+    60% {
+        border: 5px solid rgb(255, 47, 206);
+    }
+
+    70% {
+        border: 5px solid rgb(255, 47, 47);
+        transform: rotate(-50deg);
+    }
+
+    100% {
+        border: 5px solid rgb(47, 255, 224);
+    }
+}
+
+
+.AKname {
+
+    color: rgb(253, 15, 15);
+    font-weight: bolder;
+    font-size: 2.5rem;
+    font-family: 'Mochiy Pop One', sans-serif;
+    animation: akname2 5s ease-out infinite;
+}
+
+@keyframes akname2 {
+    0% {
+        color: red;
+    }
+
+    20% {
+        color: rgba(255, 0, 0, 0.687);
+    }
+
+    40% {
+        color: orange;
+    }
+
+    50% {
+        color: rgba(255, 166, 0, 0.743);
+    }
+
+    70% {
+        color: yellow;
+    }
+
+    80% {
+        color: rgba(255, 255, 0, 0.779);
+    }
+
+    90% {
+        color: rgba(255, 0, 0, 0.687);
+    }
+
+    100% {
+        color: orange;
+    }
+
+
+}
+
+.introimg {
+    width: 100vw;
+    height: 100vh;
+    z-index: -99999;
+    position: fixed;
+    /* opacity: 0.9; */
+}
+
+.AKsyntax {
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 1.3rem;
+    font-family: 'Averia Libre', cursive;
+}
+
+.footernav {
+    width: 100vw;
+    height: 13vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.abtn {
+    text-decoration: none;
+    color: white;
+    background-color: #830d9d;
+    padding: 0.8rem;
+    border-radius: 50px 50px 50px 50px;
+    box-shadow: 2px 2px 2px white;
+    border-bottom: 2px solid black;
+    width: 7rem;
+    display: flex;
+    justify-content: center;
+}
+
+.topnav {
+
+    display: flex;
+    align-items: center;
+    color: aliceblue;
+    flex-wrap: nowrap;
+    width: 50vw;
+    font-weight: bold;
+    overflow-x: scroll;
+}
+
+a.nvcont:hover {
+    color: aqua;
+}
+
+.nvdiv {
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    padding: 0.3rem;
+    font-family: 'Bebas Neue', 'Secular One', 'Rubik Moonrocks', 'Roboto', 'Permanent Marker', 'Comfortaa', 'Abril Fatface', ;
+}
+
+.nvname {
+    width: 25vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    color: aliceblue;
+    font-weight: bold;
+
+
+}
+
+.nvcont {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    text-wrap: nowrap;
+}
+
+.nvname2 {
+    display: flex;
+    text-decoration: none;
+    color: white;
+    font-family: 'Bebas Neue', 'Secular One', 'Rubik Moonrocks', 'Roboto', 'Permanent Marker', 'Comfortaa', 'Abril Fatface', ;
+    font-size: 30px;
+}
+
+.red {
+    color: rgb(253, 0, 82);
+}
+
+.white {
+    color: aliceblue;
+}
+
+.SGs7c {
+    width: 25vw;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    line-height: 32px;
+}
+
+.SGul {
+    display: flex;
+    flex-direction: column;
+    line-height: 29px;
+    height: 29px;
+    overflow: hidden;
+    font-family: 'Bebas Neue', 'Secular One', 'Rubik Moonrocks', 'Roboto', 'Permanent Marker', 'Comfortaa', 'Abril Fatface', ;
+}
+
+.SGul span {
+    list-style: none;
+    margin-left: 10px;
+    position: relative;
+    animation: say 6s infinite;
+
+}
+
+@keyframes say {
+    10% {
+        transform: translateY(-112%);
+    }
+
+    25% {
+        transform: translateY(-100%);
+    }
+
+    35% {
+        transform: translateY(-212%);
+    }
+
+    50% {
+        transform: translateY(-200%);
+    }
+
+
+}
+
+
+.bioanime {
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    background-color: rgba(16, 4, 4, 0.603);
+}
+
+.Biocont {
+    display: flex;
+    justify-content: left;
+    background-color: rgba(0, 0, 0, 0.336);
+    color: aqua;
+    flex-direction: column;
+    padding: 10px;
+    box-shadow: inset 20px 20px 100px rgb(7 22 82), inset -100px -20px 200px rgb(169 5 5);
+}
+
+.Bio {
+    margin-top: 10px;
+    box-shadow: -10px -10px 10px rgb(0, 0, 0), 10px 10px 10px rgb(1, 9, 32);
+    border-top: 2px solid rgb(1, 9, 32);
+    border-right: 2px solid rgb(0, 0, 0);
+    border-bottom: 2px solid rgb(0, 0, 0);
+    border-left: 2px solid rgb(1, 9, 32);
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------------- */
+.SGul2 {
+    line-height: 29px;
+    height: 29px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.SGul2 span {
+    list-style: none;
+    margin-left: 10px;
+    position: relative;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    animation: slide2 14s ease-out infinite;
+}
+
+@keyframes slide2 {
+    4% {
+        transform: translateY(-112%);
+    }
+
+    8% {
+        transform: translateY(-100%);
+    }
+
+    16% {
+        transform: translateY(-212%);
+    }
+
+    20% {
+        transform: translateY(-200%);
+    }
+
+    24% {
+        transform: translateY(-312%);
+    }
+
+    28% {
+        transform: translateY(-300%);
+    }
+
+    32% {
+        transform: translateY(-412%);
+    }
+
+    36% {
+        transform: translateY(-400%);
+    }
+
+    40% {
+        transform: translateY(-512%);
+    }
+
+    44% {
+        transform: translateY(-500%);
+    }
+
+    48% {
+        transform: translateY(-612%);
+    }
+
+    52% {
+        transform: translateY(-600%);
+    }
+
+    56% {
+        transform: translateY(-712%);
+    }
+
+    58% {
+        transform: translateY(-700%);
+    }
+
+    62% {
+        transform: translateY(-812%);
+    }
+
+    66% {
+        transform: translateY(-800%);
+    }
+
+    70% {
+        transform: translateY(-912%);
+    }
+
+    74% {
+        transform: translateY(-900%);
+    }
+
+    78% {
+        transform: translateY(-1012%);
+    }
+
+    82% {
+        transform: translateY(-1000%);
+    }
+
+    86% {
+        transform: translateY(-1112%);
+    }
+
+    90% {
+        transform: translateY(-1100%);
+    }
+
+    92% {
+        transform: translateY(-1212%);
+    }
+
+    96% {
+        transform: translateY(-1200%);
+    }
+
+    100% {
+        transform: translateY(-1312%);
+    }
+
+
+}
+
+/* span.aknameu{
+    animation: akname3 5s  infinite;
+} */
+@keyframes akname3 {
+    0% {
+        color: rgb(0, 255, 255);
+    }
+
+    20% {
+        color: rgba(255, 251, 0, 0.687);
+    }
+
+    40% {
+        color: rgb(255, 0, 251);
+    }
+
+    50% {
+        color: rgba(0, 255, 136, 0.743);
+    }
+
+    70% {
+        color: yellow;
+    }
+
+    80% {
+        color: rgba(255, 0, 0, 0.779);
+    }
+
+    90% {
+        color: rgba(255, 0, 98, 0.687);
+    }
+
+    100% {
+        color: orange;
+    }
+
+
+}
+
+/* --------------------n ----------------- */
+
+.ulbio {
+    margin: 10px;
+    list-style: square;
+}
+
+.int1 {
+    height: auto;
+    width: auto;
+}

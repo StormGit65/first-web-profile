@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wait a sec.</title>
+
+
+    <!-- CSS only -->
+    <link rel="stylesheet" href="preload.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <link rel="stylesheet" href="safe.css">
+</head>
+
+<body>
+    <div id="preloader">
+        <img src="opgifload.gif" id="loading">
+    </div>
+    <div class="modal fade bg-danger" id="coc" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-warning">
+                <div class="modal-header bg-warning">
+                    <!-- ------------------- -->
+                    <h5 class="modal-title" id="exampleModalToggleLabel">
+                        <form action="acv2.html" onsubmit="return passcheck()">
+                            What Am I Doing :
+                            <input type="password" required id="pass">
+                            <input type="submit" class="bg-success">
+                            <!-- <a href="test.html" id="hidden" class="btn btn-danger">ohh yeah!!...letsgoowwoo!</a> -->
+                        </form>
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <a class="btn btn-danger" data-bs-toggle="modal" href="#coc" role="button">HElloww!?, Click me👈</a>
+
+
+
+
+
+
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+        crossorigin="anonymous"></script>
+        <script src="removeBanner.js"></script>
+    <script src="safe.js"></script>
+    <script src="preload.js"></script>
+</body>
+
+</html>

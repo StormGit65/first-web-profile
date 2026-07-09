@@ -1,0 +1,16 @@
+
+
+
+.s1::before{
+    content:"@Contemplate";
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: rgb(249, 241, 122);
+   
+    animation: animate2 5s linear infinite;
+    -webkit-animation: animate2 5s linear infinite;
+    overflow: hidden;
+
+}

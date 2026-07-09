@@ -1,0 +1,25 @@
+#preloader{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(4, 2, 4) ;
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+    z-index: 99999999999999999;
+    top: 0;
+    left: 0;
+}
+#loading{
+height: 50vh;
+}
+#l2 p{
+color: aqua;
+font-size: 3em;
+}
+#l2d{
+    background-color: aqua;
+    height: 0.8em;
+    width: 4em;
+    
+}

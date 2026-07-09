@@ -1,0 +1,147 @@
+
+  @import url('https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    z-index: 1;
+}
+
+body{
+    background-color: rgb(0, 3, 13);
+    color: aliceblue;
+    font-family: 'Patrick Hand SC', cursive;
+    padding:5% 5% 50% 5%;
+    overflow: hidden;
+    overflow-y: auto;
+}
+.hd{
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+}
+.hd p{
+    font-size:xx-large;
+    border-radius: 5rem;
+    padding: 1rem;
+    box-shadow: 0px 0px 47px -11px aqua;
+}
+
+footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+footer div{
+    display: flex;
+    align-items: center;
+    height: 8vh;
+    position: fixed;
+    bottom: 10vh;
+    background-color: rgb(0, 38, 70);
+    width: 80%;
+    border-radius: 5em;
+    padding: 0 1em;
+}
+.f80{
+    width: 75%;
+}
+.f20{
+    display: flex;
+    flex-direction: row-reverse;
+    width: 20%;
+}
+div.ac-cont{
+    width: 100%;
+    
+    overflow: hidden;
+    padding: 1em;
+    display: flex;
+    margin: 2rem 0;
+    align-items: center;
+}
+div.acv{
+    display: flex;
+    flex-direction: column;
+    width: 20rem;
+    box-shadow: 0px 0px 47px -11px rgb(255, 0, 102);
+    border-radius: 10px;
+}
+.acv span{
+    width: 100%;
+    
+}
+.acinfo{
+    padding: 1em;
+    background-color: rgba(255, 0, 115, 0.493);
+}
+img{
+    width: 100%;
+}
+.img-cbse{
+    width: 100%;
+display: flex;
+border-radius:  5px 5px 0 0;
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.flex{
+    display: flex;
+}
+h3{
+    background-color: yellow;
+    color: black;
+}
+.hl{
+    background-color: greenyellow;
+    color: black;
+}
+.hl a{
+    color: black;
+}
+.note{
+    background-color: aquamarine;
+    color: red;
+    border: 2px solid black;
+}
+.bgcr{
+    background-color: red;
+    display: inline;
+    padding: 0 5px;
+    margin: 0 5px;
+    color: aliceblue;
+}
+#cbser div{
+    width: 90%;
+}
+div#cbser{
+    width: 100vw;
+    height: 100%;
+    z-index: 10;
+    position: fixed;
+    overflow: hidden;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 0, 0, 0.307);
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    
+    display: none;
+}
+button{
+    background-color: rgba(240, 255, 255, 0);
+}
+#rdiv{
+    overflow: scroll;
+    width: 100%;
+   
+}
